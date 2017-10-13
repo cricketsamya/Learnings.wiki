@@ -19,9 +19,15 @@ You should see something like..
 
 Counting objects: 126, done.
 Delta compression using up to 4 threads.
+
 Compressing objects: 100% (93/93), done.
+
 Writing objects: 100% (126/126), 63.03 KiB | 2.42 MiB/s, done.
+
 Total 126 (delta 17), reused 0 (delta 0)
+
 remote: Resolving deltas: 100% (17/17), done.
+
 To https://github.com/cricketsamya/----.git
+
 [new branch]      master -> master
